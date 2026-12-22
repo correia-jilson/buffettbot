@@ -2,6 +2,9 @@
 
 🤖 An AI-powered chatbot that provides investment wisdom based on Warren Buffett's teachings and philosophy.
 
+<img width="563" height="584" alt="image" src="https://github.com/user-attachments/assets/283d54c2-3105-457f-ab01-b5e7fc40afe0" />
+
+
 ## 🚀 Features
 
 - **💬 Interactive Chat**: Natural conversation interface for investment questions
